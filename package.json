@@ -20,8 +20,7 @@
     "ip-address": ">=10.3.1",
     "minimatch": ">=10.2.3",
     "pacote": ">=21.5.1",
-    "sigstore": ">=4.1.1",
-    "tar": ">=8.0.2"
+    "sigstore": ">=4.1.1"
   },
   "devDependencies": {
     "jest": "^30.4.2",
