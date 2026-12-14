@@ -2,6 +2,7 @@
 FROM node:26-alpine AS base
 WORKDIR /app
 COPY package*.json ./
+RUN apk update && apk upgrade --no-cache
 
 # Stage 2: Development dependencies
 FROM base AS development
